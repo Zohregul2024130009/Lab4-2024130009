@@ -34,7 +34,7 @@ public class L2024130009_7_Test {
     /** Purpose: problem example 1, two separate groups. Case: s="dcab", pairs=[[0,3],[1,2]], expected "bacd". */
     @Test
     public void testExample1() {
-        assertEquals("wrong", solution.smallestStringWithSwaps("dcab", p(new int[][]{{0, 3}, {1, 2}})));
+        assertEquals("bacd", solution.smallestStringWithSwaps("dcab", p(new int[][]{{0, 3}, {1, 2}})));
     }
 
     /** Purpose: problem example 2, all indices in one group. Case: s="dcab", pairs=[[0,3],[1,2],[0,2]], expected "abcd". */
